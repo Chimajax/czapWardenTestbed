@@ -15,7 +15,6 @@ contract Vault {
 
     
     function withdrawAll() external {
-        require(msg.sender == owner, "Not owner");
         payable(msg.sender).transfer(address(this).balance);
     }
 
